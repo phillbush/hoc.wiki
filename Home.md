@@ -221,7 +221,7 @@ The assignment operators **+=** ,  **-=** ,  **\*=** ,  **/=** , and  **%= .**
 
 The increment and decrement operators **++** and **--**. 
 
-Short-circuit evaluation of the logical operators **&&** and **|| ** (in the book, both sides of the operator are always evaluated, as it had no left-to-right evaluation or early termination). 
+Short-circuit evaluation of the logical operators **&&** and **||** (in the book, both sides of the operator are always evaluated, as it had no left-to-right evaluation or early termination). 
 
 The **for** control-flow statement, with expressions that can be omitted. 
 
