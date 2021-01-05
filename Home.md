@@ -208,32 +208,19 @@ Brian W. Kernighan, and Rob Pike, _The UNIX Programming Environment_ , Prentice 
 A **hoc** utility first appeared in the book The UNIX Programming Environment by Brian Kernighan and Rob Pike. 
 
 The following is a list of extensions of this implementation, that do not appear in the book, or appear in the book as an exercise. 
-
-The modulus and unary plus operators. 
-
-The . (period) variable, which evaluates to the last printed value. 
-
-Semicolons as statement terminators. 
-
-The rand() and the atan(y,x) built-in functions. 
-
-The assignment operators **+=** ,  **-=** ,  **\*=** ,  **/=** , and  **%= .** 
-
-The increment and decrement operators **++** and **--**. 
-
-Short-circuit evaluation of the logical operators **&&** and **||** (in the book, both sides of the operator are always evaluated, as it had no left-to-right evaluation or early termination). 
-
-The **for** control-flow statement, with expressions that can be omitted. 
-
-The **break** and **continue** control-flow statements. 
-
-Support for comments. 
-
-Support for expression list (list of expressions separated by comma). 
-
-Support for assigning strings to variables. 
-
-Support for converting strings to numbers. 
+* The modulus and unary plus operators. 
+* The . (period) variable, which evaluates to the last printed value. 
+* Semicolons as statement terminators. 
+* The rand() and the atan(y,x) built-in functions. 
+* The assignment operators **+=** ,  **-=** ,  **\*=** ,  **/=** , and  **%= .** 
+* The increment and decrement operators **++** and **--**. 
+* Short-circuit evaluation of the logical operators **&&** and **||** (in the book, both sides of the operator are always evaluated, as it had no left-to-right evaluation or early termination). 
+* The **for** control-flow statement, with expressions that can be omitted. 
+* The **break** and **continue** control-flow statements. 
+* Support for comments. 
+* Support for expression list (list of expressions separated by comma). 
+* Support for assigning strings to variables. 
+* Support for converting strings to numbers. 
 
 ## BUGS
 
