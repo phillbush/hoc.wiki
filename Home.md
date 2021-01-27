@@ -32,7 +32,7 @@ String literals are strings of characters surrounded by double quotes. Backslash
 * **\"** 
 
   Double quote. 
-* **\\(aq** 
+* **\(aq** 
 
   Single quote. 
 * **\a** 
