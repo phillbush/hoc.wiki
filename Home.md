@@ -7,7 +7,7 @@ hoc - interpreter for floating point arithmetic language
 
 ## SYNOPSIS
 
-**hoc** [ _file_ [ _argument ..._ ]] 
+**hoc** [ file  _[_ _argument ..._ ]] 
 
 ## DESCRIPTION
 
@@ -113,15 +113,15 @@ Function calls consist of a function name followed by a comma-delimited list of 
   Returns the angle whose tangent is y/x. 
 
 Operators can be used to create a new expression from existing ones. An operator can be unary (use a single expression) or binary (use two expressions). The operators, in decreasing order of precedence, are listed below; operators listed together have the same precedence. All operators expect a numeric value and will convert strings to numbers as needed. All operators are binary and associate from left to right, unless explicitly stated otherwise. 
+* **$** 
+
+  (unary, right associative) Access command-line arguments. $1 is the first command-line argument, $2 is the second, and so on. $0 is the name of the input file. If a value greater than the number of command-line argument is used, returns 0.0 instead. 
 * **^** 
 
   (right associative) Exponentiation. 
 * **! - + -- ++** 
 
   (unary, right associative) Logical negation, unary minus, unary plus, decrement operator, and increment operator. The decrement and increment operators have the prefix and postfix form. 
-* **$** 
-
-  (unary, right associative) Access command-line arguments. $1 is the first command-line argument, $2 is the second, and so on. $0 is the name of the input file. If a value greater than the number of command-line argument is used, returns 0.0 instead. 
 * **\* / %** 
 
   Multiplication, division, and modulus. 
@@ -281,6 +281,7 @@ The following is a list of extensions of this implementation, that do not appear
 * Support for expression list (list of expressions separated by comma). 
 * Support for assigning strings to variables. 
 * Support for converting strings to numbers. 
+* Support for escaping line breaks. 
 
 ## BUGS
 
