@@ -7,7 +7,7 @@ hoc - interpreter for floating point arithmetic language
 
 ## SYNOPSIS
 
-**hoc** [ file  _[_ _argument ..._ ]] 
+**hoc** [ _file_ [ _argument ..._ ]] 
 
 ## DESCRIPTION
 
@@ -26,7 +26,7 @@ An expression can be a number constant, a string literal, a variable name, a fun
 Number constants can be expressed in the decimal notation (12.345), or in the decimal scientific notation (12.345e-67). The number format is that recognized by _atof_(3) and _scanf_(3). 
 
 String literals are strings of characters surrounded by double quotes. Backslash escapes are used to include a special character in a string. The following is a list of supported backslash escapes and the character they represent. 
-* **\\\** 
+* **\\** 
 
   Literal backslash. 
 * **\"** 
